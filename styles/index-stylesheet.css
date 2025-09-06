@@ -1,0 +1,57 @@
+/*classes*/
+.card {
+    display: block;
+    width: 1000px;
+    height: 300px;
+    margin: 20px auto;
+}
+.card-header {
+    font: bold italic 14px/1.5 Papyrus, Helvetica, Papyrus, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+.card-body {
+    font: bold italic 14px/1.5 Papyrus, Helvetica, Papyrus, sans-serif;
+}
+.card-footer {
+    font: bold italic 14px/1.5 Papyrus, Helvetica, Papyrus, sans-serif;
+    margin-top: max(100px, 100px);
+}
+
+/*IDs*/
+/*card 1*/
+#card1{
+    border: 5px solid black;
+    background-color: darkgoldenrod;
+}
+#card1-header {
+    border-bottom: black solid 1px;
+}
+#card1-footer {
+    border-top: black solid 1px;
+}
+
+/*card 2*/
+#card2{
+    border: coral solid 5px;
+    background-color: mediumaquamarine;
+    color: coral;
+}
+#card2-header {
+    border-bottom: coral solid 1px;
+}
+#card2-footer {
+    border-top: coral solid 1px;
+}
+
+/*card 3*/
+#card3{
+    border: 5px solid midnightblue;
+    background-color: orangered;
+}
+#card3-header {
+    border-bottom: midnightblue solid 1px;
+}
+#card3-footer {
+    border-top: midnightblue solid 1px;
+}
